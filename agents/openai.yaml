@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sola Motion Design"
+  short_description: "Distinctive websites with bold motion and polished UX"
+  default_prompt: "Use $sola-motion-design to build a distinctive multipage website with expressive motion and carefully tested mobile UX."
