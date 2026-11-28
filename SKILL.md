@@ -30,7 +30,7 @@ Before implementation, consider distinct creative directions from the observed r
 
 Use decisive art direction. Avoid default rounded-card grids, arbitrary gradients, repeated hero formulas, or swapping a stock 3D object into the same layout. These elements can be appropriate, but they must serve this project's concept. Oversized typography and rich motion should communicate the identity rather than become a universal formula.
 
-Choose text alignment and the relationship between type and imagery from the project's concept. Do not automatically repeat a left-aligned text block with an animated object on the right. Left-aligned type, simple text, and split layouts remain valid when they are deliberate and fit this project; they are not forbidden. Sola likes kinetic marquees: preserve approved marquees and consider them when they suit the identity, with the same pause and reduced-motion support as other persistent motion.
+For new designs, center hero and major section headings by default. Place the heading block on the section’s centerline and center its wrapped lines on desktop and mobile. Longer paragraphs, forms, and lists can keep a natural reading edge. Use an offset heading when the brief calls for it or the artwork needs that space. Sola likes kinetic marquees: preserve approved marquees and consider them when they suit the identity, with the same pause and reduced-motion support as other persistent motion.
 
 Treat premium, luxury, exclusive, and world-class as requirements for execution quality: precise timing, convincing materials, coherent composition, and polished interaction. These words do not imply conservative motion. Set motion intensity from the user's explicit brief and references; never silently reduce a request for bold or spectacular motion to a familiar “quiet luxury” treatment. A restrained palette or clean layout can coexist with dramatic choreography. Use quieter motion when the user requests it or the chosen experience calls for it, while preserving the agreed ambition.
 
@@ -48,7 +48,7 @@ Read [cinematic journeys and optional media](references/cinematic-journeys-and-m
 
 ## Make the motion substantial
 
-- Include a clearly perceptible signature behavior and supporting interactions. Entrance fades and generic floating decorations alone do not meet this brief.
+- Make new sites animation-rich. Carry the signature movement beyond the hero into section transitions and interactive details. For example, a product can turn as its features come into view, then respond to a visitor selecting a finish. Stagger these moments so headings have time to settle and actions stay easy to use.
 - For an explicit “wow” motion brief, define the perceptible event before implementation: what changes in scale, perspective, composition, material, typography, or response to the visitor, and why that change belongs to the brand. Gentle image zooms, light sweeps, small rotations, or an opening cap do not automatically satisfy that ambition merely because they animate or use 3D. Judge their actual impact in the composition.
 - Make the site's expressive character apparent early in the normal visit, and make deeper interactions discoverable. The main experience can live later in the page when the story benefits; avoid burying the only substantial motion below several conventional sections or behind an unexplained control. This does not require a 3D hero, continuous scroll journey, or a fixed section order.
 - Choreograph motion: establish a starting composition, a transformation or interaction, and a readable resting or repeating state. Continuous ambient motion may remain active after an entrance when it suits the concept.
@@ -64,7 +64,7 @@ Read [motion engineering and review notes](references/motion-and-review.md) when
 
 ## Compose for readability across devices
 
-- Use eyebrow text, chapter numbers, captions, and instructions only when they add useful orientation. Remove redundant labels and repeated brand claims before shrinking text to fit. The main heading, artwork, and primary action should have a clear hierarchy.
+- Keep visible copy minimal. Start with a short, specific heading. Add a supporting line only when it answers a question the heading and imagery leave open. Cut filler taglines, decorative eyebrows, and repeated claims. Keep the labels, instructions, and details visitors need to act.
 - Treat headings and animated art as independently arranged layers. Text may cross imagery intentionally, using contrast, a foreground outline, or a repeating reveal, but must remain understandable through the motion cycle.
 - Resolve collisions through placement, typography metrics, depth, and animation paths before making the signature artwork insignificant. Keep the visual impact while leaving text and controls usable.
 - Inspect the full animated envelope, including rotation extremes and alternate scene modes. A single attractive frame is insufficient.
