@@ -13,7 +13,7 @@ Record a compact reference study: source URL, what was actually observed about c
 
 Explore contrasting references rather than collecting several versions of one familiar style. Develop different possible compositions before choosing one. Combine principles into an original direction grounded in the current brief; do not copy a whole page, brand, asset, or motion sequence.
 
-There is no prescribed font family, palette, headline size, alignment, object position, section order, or signature effect. Left-aligned text is valid when deliberate. Centered type, huge condensed headings, floating objects, tilted imagery, and editorial layouts are also choices, not defaults. Judge whether the new direction would still feel distinct if its brand name and colors were removed.
+Sola prefers centered hero and major section headings, minimal copy, and rich motion. Within those preferences, vary the composition, typography, and relationship between text and imagery for each brief. Judge whether the direction would still feel distinct if its brand name and colors were removed.
 
 ## Previous projects
 
