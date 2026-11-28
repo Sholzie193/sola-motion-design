@@ -7,6 +7,12 @@
 
 For each new website or substantial creative exploration, inspect relevant examples from both sources using permitted browser tools. Follow through to live examples when available; gallery thumbnails alone do not establish how a transition behaves. Select references for the current business and desired experience, not because the same examples worked on a previous project.
 
+## Study the standout interaction on both platforms
+
+On Awwwards and MotionSites, select references for the strength of their interaction and animation. For each platform, record one sequence in concrete terms: what the visitor sees before it starts, what initiates it, how the subject or layout changes over time, and what the visitor can control or discover afterward. Observe a complete sequence or interaction where playback is available. If a preview is unavailable, try another relevant example or use a creator’s description and clearly identify the evidence.
+
+Use the two observations to propose an original signature moment for the current subject. Name the principle borrowed from each reference and explain what changes in your version. Carry that idea through the build and revisit the reference notes during motion review. The finished experience must deliver a perceptible creative payoff on the ordinary visitor path, including beyond the opening animation.
+
 ## Observe, synthesize, and invent
 
 Record a compact reference study: source URL, what was actually observed about composition and movement, the principle worth adapting, and how the proposed design will differ. Observe hierarchy, typography, whitespace, imagery, transitions, interaction responses, and responsive arrangements as relevant. Distinguish observation from inference and report unavailable pages honestly.
