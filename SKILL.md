@@ -36,6 +36,14 @@ Treat premium, luxury, exclusive, and world-class as requirements for execution 
 
 For a new design, implement and inspect the defining composition plus its transition into the next section before propagating the system across routes. Iterate autonomously within the brief; this is not an extra approval gate.
 
+## Design for a wow moment
+
+For every new site or major redesign, ask what visitors could experience here that belongs specifically to this subject. Sketch two distinctly different answers in a sentence each. Choose the one that reveals something worth seeing or doing. For example, opening a garment’s pleat could unfold a pattern view and expose how the garment is cut. Invent a fresh event for each brief.
+
+Storyboard the chosen moment from an ordinary visitor’s point of view. Describe what they see first, what triggers the change, what transforms, and what they can explore when it settles. Carry one recognizable gesture into a related inner page or interaction. Give the reduced-motion version the same reveal through a direct state change.
+
+During review, take the normal visitor path and describe the moment you actually encountered. If the effect could move unchanged to an unrelated business, revise the subject, composition, or interaction and try it again. For a focused repair, preserve the existing signature moment and check how the edit affects it.
+
 ## Choose the medium and shape the story
 
 - Choose the hero's medium from the concept and available assets. Typography, illustration, photography, real-time 3D, video, or a combination are all valid. Neither an image hero, a video file, nor a 3D scene is required. Do not introduce video production or a new asset dependency merely because this skill supports it.
