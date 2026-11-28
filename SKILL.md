@@ -38,7 +38,7 @@ For a new design, implement and inspect the defining composition plus its transi
 
 ## Design for a wow moment
 
-Sola wants bold, sustained motion that visitors can feel during an ordinary visit. Give the defining sequence enough time and visual range to register: let a silhouette bend under tension, a scene turn in depth, or an entire composition change in response to a gesture. Start the movement on the normal browsing path and develop it over several beats. Carry its consequences into scrolling, exploration, and inner pages. Keep text spare and navigation immediate while giving the art room to move.
+A standout, original interaction or animation is required for every new site and major redesign. Use the Awwwards and MotionSites research to choose the movement principle behind it. Sola wants bold, sustained motion that visitors can feel during an ordinary visit. Give the defining sequence enough time and visual range to register: let a silhouette bend under tension, a scene turn in depth, or an entire composition change in response to a gesture. Start the movement on the normal browsing path and develop it over several beats. Carry its consequences into scrolling, exploration, and inner pages. Keep text spare and navigation immediate while giving the art room to move.
 
 For every new site or major redesign, ask what visitors could experience here that belongs specifically to this subject. Sketch two distinctly different answers in a sentence each. Choose the one that reveals something worth seeing or doing. For example, opening a garment’s pleat could unfold a pattern view and expose how the garment is cut. Invent a fresh event for each brief.
 
